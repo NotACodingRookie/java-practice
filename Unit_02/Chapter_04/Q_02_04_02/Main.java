@@ -26,5 +26,6 @@ public class Main {
         }
         
         System.out.printf("Total points thrown: %d", pointTotal);
+        scannerObj.close();
     }
 }

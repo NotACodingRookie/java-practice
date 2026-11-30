@@ -26,5 +26,6 @@ public class Main {
         }
         System.out.println(String.format("min: %d", min));
         System.out.println(String.format("max: %d", max));
+        input.close();
     }
 }
