@@ -8,7 +8,7 @@ public class Main {
 
         String message = input.nextLine();
         int K = input.nextInt();
-        String alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        String alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";   
 
         for (int i = 0; i < message.length(); i++) {
             String ch = message.substring(i, i + 1);
@@ -22,7 +22,7 @@ public class Main {
             }
         }
         System.out.println();
-        
+
         input.close();
     }
 }
